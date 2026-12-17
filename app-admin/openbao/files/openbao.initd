@@ -1,0 +1,20 @@
+#!/sbin/openrc-run
+# Copyright 2015-2026 Gentoo Authors
+# Distributed under the terms of the GNU General Public License v2
+
+description="OpenBao server"
+group=${group:-openbao}
+pidfile=${pidfile:-"/run/${RC_SVCNAME}.pid"}
+rc_ulimit=${rc_ulimit-"-n 65536"}
+user=${user:-openbao}
+
+command="/usr/bin/bao"
+command_args="server ${command_args}"
+command_background="true"
+command_user="${user}:${group}"
+output_log="/var/log/openbao/openbao.log"
+error_log="/var/log/openbao/openbao.log"
+
+depend() {
+	need net
+}

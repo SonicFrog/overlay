@@ -1,0 +1,7 @@
+# you can change the init script behavior by setting those parameters
+# - group (default: openbao)
+# - pidfile (default: /run/openbao.pid)
+# - user (default: openbao)
+
+# extra arguments for the openbao server
+command_args="-config=/etc/openbao/openbao.hcl"
