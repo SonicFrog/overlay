@@ -1,0 +1,12 @@
+DEFINED_PHASES=compile install prepare
+DEPEND=app-admin/pass otp? ( app-admin/pass-otp ) sys-apps/gawk sys-apps/sed x11-misc/rofi wayland? ( gui-apps/wl-clipboard ) X? ( x11-misc/xdotool )
+DESCRIPTION=rofi frontend for pass
+EAPI=7
+HOMEPAGE=https://github.com/carnager/rofi-pass
+IUSE=otp wayland X
+KEYWORDS=~amd64 ~x86
+LICENSE=GPL-3
+RDEPEND=app-admin/pass otp? ( app-admin/pass-otp ) sys-apps/gawk sys-apps/sed x11-misc/rofi wayland? ( gui-apps/wl-clipboard ) X? ( x11-misc/xdotool )
+SLOT=0
+SRC_URI=https://github.com/carnager/rofi-pass/archive/2.0.2.tar.gz -> rofi-pass-2.0.2.tar.gz
+_md5_=2c3c59fa70f0a8dbff857e613c1c6b28

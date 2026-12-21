@@ -1,0 +1,9 @@
+DEFINED_PHASES=install
+DESCRIPTION=Stack trace visualizer
+EAPI=6
+HOMEPAGE=https://github.com/brendangregg/FlameGraph
+KEYWORDS=~amd64 ~x86
+LICENSE=MIT
+SLOT=0
+SRC_URI=https://github.com/brendangregg/FlameGraph/archive/v1.0.tar.gz -> flamegraph-1.0.tar.gz
+_md5_=d916c33018330f7a23933d302894ad98
